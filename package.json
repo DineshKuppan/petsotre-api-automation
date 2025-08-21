@@ -1,0 +1,31 @@
+{
+  "name": "petstore-api-automation",
+  "version": "1.0.0",
+  "description": "Comprehensive API test automation for Pet Store using Playwright",
+  "main": "src/server/app.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api/",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "serve": "node src/server/app.js",
+    "coverage": "node src/utils/coverage-tracker.js",
+    "generate-tests": "node scripts/generate-tests.js",
+    "gemini-generate": "node scripts/gemini-integration.js",
+    "setup": "chmod +x scripts/setup.sh && ./scripts/setup.sh",
+    "demo": "bash scripts/demo-workflow.sh"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "swagger-parser": "^10.0.3",
+    "axios": "^1.6.0",
+    "@google-ai/generativelanguage": "^2.5.0",
+    "@google/generative-ai": "^0.1.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "faker": "^6.6.6",
+    "dotenv": "^16.3.1"
+  }
+}
