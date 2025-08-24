@@ -27,5 +27,8 @@
     "@playwright/test": "^1.40.0",
     "faker": "^6.6.6",
     "dotenv": "^16.3.1"
+  },
+  "bin": {
+    "ask-gemini": "scripts/ask-gemini.js"
   }
 }
